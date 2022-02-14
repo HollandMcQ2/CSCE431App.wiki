@@ -6,7 +6,7 @@ rails generate model Member user:references attendance_count:string has_paid_due
 
 rails generate model Calendar event_id:integer notification_frequency:string
 
-rails generate model Event calendar:references time:datetime location:string link:string is_mandatory:boolean is_recurring:boolean description:text
+rails generate model Event time:datetime location:string link:string is_mandatory:boolean is_recurring:boolean description:text
 
 rails generate model Home slider_image_1:string slider_image_2:string slider_image_3:string slider_image_4:string slider_image_5:string heading:text summary:text
 
